@@ -1,0 +1,4 @@
+1,Luigi,Brother
+2,Yoshi,Loyal Steed
+3,Peach,Friend
+4,Bowser,King of Koopas
